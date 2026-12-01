@@ -1,0 +1,313 @@
+Источники изображений и лицензии
+============================================================
+
+Все изображения взяты из Wikimedia Commons (https://commons.wikimedia.org) и публикуются на свободных лицензиях.
+
+Файлы лежат в папке assets/img/ сайта.
+
+
+Файл на сайте: assets/img/kremlin-panorama.jpg
+  Название: Казанский кремль. Панорама с колеса обозрения.jpg
+  Автор: Fendes
+  Лицензия: CC BY-SA 4.0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D1%80%D0%B5%D0%BC%D0%BB%D1%8C._%D0%9F%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0_%D1%81_%D0%BA%D0%BE%D0%BB%D0%B5%D1%81%D0%B0_%D0%BE%D0%B1%D0%BE%D0%B7%D1%80%D0%B5%D0%BD%D0%B8%D1%8F.jpg
+
+Файл на сайте: assets/img/kremlin-exterior.jpg
+  Название: Kazan Kremlin exterior view 08-2016 img1.jpg
+  Автор: A.Savin
+  Лицензия: FAL
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Kazan_Kremlin_exterior_view_08-2016_img1.jpg
+
+Файл на сайте: assets/img/spasskaya-tower.jpg
+  Название: Spasskaya Tower of Kazan Kremlin, 19 September 2020.jpg
+  Автор: FingerWiki
+  Лицензия: CC BY-SA 4.0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Spasskaya_Tower_of_Kazan_Kremlin,_19_September_2020.jpg
+
+Файл на сайте: assets/img/cannon-yard.jpg
+  Название: Kazan Kremlin Bezymyannaya Tower and Cannon Yard 08-2016.jpg
+  Автор: A.Savin
+  Лицензия: FAL
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Kazan_Kremlin_Bezymyannaya_Tower_and_Cannon_Yard_08-2016.jpg
+
+Файл на сайте: assets/img/kazan-from-kremlin.jpg
+  Название: City view of Kazan from Kremlin.jpg
+  Автор: Amikeco (В. Иванов)
+  Лицензия: CC0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:City_view_of_Kazan_from_Kremlin.jpg
+
+Файл на сайте: assets/img/kazan-night.jpg
+  Название: Kazan city night aerial view southboubd (16862948046).jpg
+  Автор: Artem Svetlov from Moscow, Russia
+  Лицензия: CC BY 2.0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Kazan_city_night_aerial_view_southboubd_(16862948046).jpg
+
+Файл на сайте: assets/img/bauman-street.jpg
+  Название: Bauman Street.jpg
+  Автор: 
+  Лицензия: CC BY-SA 2.5
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Bauman_Street.jpg
+
+Файл на сайте: assets/img/kazan-city-hall.jpg
+  Название: Kazan City Council Building 2024-07-131457.jpg
+  Автор: Mike1979 Russia
+  Лицензия: CC BY-SA 3.0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Kazan_City_Council_Building_2024-07-131457.jpg
+
+Файл на сайте: assets/img/annunciation-cathedral.jpg
+  Название: Annunciation Cathedral (Kazan)-1.jpg
+  Автор: Vyacheslav Bukharov
+  Лицензия: CC BY-SA 4.0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Annunciation_Cathedral_(Kazan)-1.jpg
+
+Файл на сайте: assets/img/kul-sharif.jpg
+  Название: Kul Sharif Mosque 03.jpg
+  Автор: MBH
+  Лицензия: CC BY 4.0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Kul_Sharif_Mosque_03.jpg
+
+Файл на сайте: assets/img/capture-1552.jpg
+  Название: Capture of Kazan, Ivan the Terrible (Grigoriy Ugryumov).jpg
+  Автор: Grigory Ugryumov
+  Лицензия: Public domain
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Capture_of_Kazan,_Ivan_the_Terrible_(Grigoriy_Ugryumov).jpg
+
+Файл на сайте: assets/img/monument-1552.jpg
+  Название: =Памятник павшим воинам в 1552 году= (г. Казань).jpg
+  Автор: Автор неизвестен (сканировано И.Е.Алексеевым 2 января 2012 г.).
+  Лицензия: Public domain
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:%3D%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%D0%BF%D0%B0%D0%B2%D1%88%D0%B8%D0%BC_%D0%B2%D0%BE%D0%B8%D0%BD%D0%B0%D0%BC_%D0%B2_1552_%D0%B3%D0%BE%D0%B4%D1%83%3D_(%D0%B3._%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%8C).jpg
+
+Файл на сайте: assets/img/sabantuy-1.jpg
+  Название: 1315 Сабантуй.jpg
+  Автор: Туймазинский вестник
+  Лицензия: CC BY 4.0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:1315_%D0%A1%D0%B0%D0%B1%D0%B0%D0%BD%D1%82%D1%83%D0%B9.jpg
+
+Файл на сайте: assets/img/sabantuy-game.jpg
+  Название: Игра на Сабантуе.jpg
+  Автор: Игорь Улитин
+  Лицензия: CC BY-SA 4.0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:%D0%98%D0%B3%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A1%D0%B0%D0%B1%D0%B0%D0%BD%D1%82%D1%83%D0%B5.jpg
+
+Файл на сайте: assets/img/sabantuy-costumes.jpg
+  Название: Group in Tatar national costumes at Sabantuy, Pavlodar.jpg
+  Автор: Graphique38
+  Лицензия: CC BY 4.0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Group_in_Tatar_national_costumes_at_Sabantuy,_Pavlodar.jpg
+
+Файл на сайте: assets/img/sabantuy-shashu.jpg
+  Название: Woman performing Shashu ritual at Sabantuy, Pavlodar.jpg
+  Автор: Graphique38
+  Лицензия: CC BY 4.0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Woman_performing_Shashu_ritual_at_Sabantuy,_Pavlodar.jpg
+
+Файл на сайте: assets/img/sabantuy-ensemble.jpg
+  Название: Chishmya vocal ensemble at Sabantuy, Pavlodar.jpg
+  Автор: Graphique38
+  Лицензия: CC BY 4.0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Chishmya_vocal_ensemble_at_Sabantuy,_Pavlodar.jpg
+
+Файл на сайте: assets/img/maslenitsa-1.jpg
+  Название: Maslenitsa in Chyornoye Lake, Kazan (2023-02-25) 02.jpg
+  Автор: Vyacheslav Kirillin
+  Лицензия: CC BY-SA 4.0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Maslenitsa_in_Chyornoye_Lake,_Kazan_(2023-02-25)_02.jpg
+
+Файл на сайте: assets/img/maslenitsa-2.jpg
+  Название: Maslenitsa in Chyornoye Lake, Kazan (2023-02-25) 09.jpg
+  Автор: Vyacheslav Kirillin
+  Лицензия: CC BY-SA 4.0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Maslenitsa_in_Chyornoye_Lake,_Kazan_(2023-02-25)_09.jpg
+
+Файл на сайте: assets/img/echpochmak.jpg
+  Название: Echpochmak-wiki.jpg
+  Автор: Viktorianec
+  Лицензия: CC BY-SA 3.0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Echpochmak-wiki.jpg
+
+Файл на сайте: assets/img/echpochmak-cafe.jpg
+  Название: Echpochmak cafe Moscow.jpg
+  Автор: Alexander V. Solomin
+  Лицензия: CC BY-SA 4.0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Echpochmak_cafe_Moscow.jpg
+
+Файл на сайте: assets/img/chalap-2.jpg
+  Название: Chalap at Navat August 2026.jpg
+  Автор: Nurken
+  Лицензия: CC BY-SA 4.0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Chalap_at_Navat_August_2026.jpg
+
+Файл на сайте: assets/img/chak-chak-1.jpg
+  Название: Chak-chak01.jpg
+  Автор: Panpanchik
+  Лицензия: CC BY 4.0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Chak-chak01.jpg
+
+Файл на сайте: assets/img/chak-chak-2.jpg
+  Название: Chak-chak (2024-04-22).jpg
+  Автор: Vyacheslav Kirillin
+  Лицензия: CC BY-SA 4.0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Chak-chak_(2024-04-22).jpg
+
+Файл на сайте: assets/img/museum-chak-chak.jpg
+  Название: Музей чак-чака.jpg
+  Автор: Сулейманова Раушания
+  Лицензия: CC BY-SA 4.0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_%D1%87%D0%B0%D0%BA-%D1%87%D0%B0%D0%BA%D0%B0.jpg
+
+Файл на сайте: assets/img/tatar-crafts.jpg
+  Название: Tatar crafts (2024-04-22) 09.jpg
+  Автор: Vyacheslav Kirillin
+  Лицензия: CC BY-SA 4.0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Tatar_crafts_(2024-04-22)_09.jpg
+
+Файл на сайте: assets/img/tatar-jewellery.jpg
+  Название: Tatar jewellery and headgears - Palace of the Viceroy, Tobolsk.jpg
+  Автор: Лапоть
+  Лицензия: CC0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Tatar_jewellery_and_headgears_-_Palace_of_the_Viceroy,_Tobolsk.jpg
+
+Файл на сайте: assets/img/tatar-dress.jpg
+  Название: Tatar dress and jewellery - late 19 - early 20 c - Kirov Regional Museum of Local Lore.jpg
+  Автор: Лапоть
+  Лицензия: CC0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Tatar_dress_and_jewellery_-_late_19_-_early_20_c_-_Kirov_Regional_Museum_of_Local_Lore.jpg
+
+Файл на сайте: assets/img/tatar-craft-workshop.jpg
+  Название: Museum-workshop of Tatar crafts, Yamashurma (2024-03-28) 62.jpg
+  Автор: Vyacheslav Kirillin
+  Лицензия: CC BY-SA 4.0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Museum-workshop_of_Tatar_crafts,_Yamashurma_(2024-03-28)_62.jpg
+
+Файл на сайте: assets/img/tatar-clothes-ufa.jpg
+  Название: Tatar clothes - Museum of Archeology and Ethnography, Ufa.jpg
+  Автор: Лапоть
+  Лицензия: CC0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Tatar_clothes_-_Museum_of_Archeology_and_Ethnography,_Ufa.jpg
+
+Файл на сайте: assets/img/tatar-clothes-ural.jpg
+  Название: Bashkir, Tatar female clothes - State Historical Museum of the Southern Urals.jpg
+  Автор: Лапоть
+  Лицензия: CC0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Bashkir,_Tatar_female_clothes_-_State_Historical_Museum_of_the_Southern_Urals.jpg
+
+Файл на сайте: assets/img/artel-ceramics.jpg
+  Название: Tatarstan artel ceramics (2023-11-15) 02.jpg
+  Автор: Vyacheslav Kirillin
+  Лицензия: CC BY-SA 4.0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Tatarstan_artel_ceramics_(2023-11-15)_02.jpg
+
+Файл на сайте: assets/img/soyembika-tower.jpg
+  Название: Soyembika Tower.jpg
+  Автор: Michael Volkov
+  Лицензия: CC BY-SA 3.0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Soyembika_Tower.jpg
+
+Файл на сайте: assets/img/soyembika-tower-2.jpg
+  Название: Söyembikä Tower 3.jpg
+  Автор: Interfase
+  Лицензия: CC BY-SA 4.0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:S%C3%B6yembik%C3%A4_Tower_3.jpg
+
+Файл на сайте: assets/img/tatar-alphabet.jpg
+  Название: Tatar alphabet book, 1912 (2023-12-05).jpg
+  Автор: Vyacheslav Kirillin
+  Лицензия: CC BY-SA 4.0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Tatar_alphabet_book,_1912_(2023-12-05).jpg
+
+Файл на сайте: assets/img/tatar-publishers.jpg
+  Название: Tatar-book-publishers.jpg
+  Автор: Press-service of the Republic of Tatarstan Plenipotentiary Representative Office in the Russian Federation
+  Лицензия: CC BY 4.0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Tatar-book-publishers.jpg
+
+Файл на сайте: assets/img/musa-dzhalil.jpg
+  Название: Musa Dzhalil, 1925 (2024-02-15).jpg
+  Автор: Vyacheslav Kirillin
+  Лицензия: CC BY-SA 4.0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Musa_Dzhalil,_1925_(2024-02-15).jpg
+
+Файл на сайте: assets/img/mushstari-street.jpg
+  Название: Казань улица Муштари 22.jpg
+  Автор: 
+  Лицензия: CC0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%8C_%D1%83%D0%BB%D0%B8%D1%86%D0%B0_%D0%9C%D1%83%D1%88%D1%82%D0%B0%D1%80%D0%B8_22.jpg
+
+Файл на сайте: assets/img/national-museum.jpg
+  Название: Национальный музей Республики Татарстан.JPG
+  Автор: Денис Петьовка
+  Лицензия: CC BY-SA 3.0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B8_%D0%A2%D0%B0%D1%82%D0%B0%D1%80%D1%81%D1%82%D0%B0%D0%BD.JPG
+
+Файл на сайте: assets/img/museum-fine-arts.jpg
+  Название: Гл здание ГМИИ РТ.JPG
+  Автор: Екатерина Егорова
+  Лицензия: Public domain
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:%D0%93%D0%BB_%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%93%D0%9C%D0%98%D0%98_%D0%A0%D0%A2.JPG
+
+Файл на сайте: assets/img/academy-of-sciences.jpg
+  Название: Tatarstan Academy of Sciences (2023-10-03) 02.jpg
+  Автор: Vyacheslav Kirillin
+  Лицензия: CC BY-SA 4.0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Tatarstan_Academy_of_Sciences_(2023-10-03)_02.jpg
+
+Файл на сайте: assets/img/ekiyat.jpg
+  Название: Театр кукол «Экият»-1.jpg
+  Автор: Фидель22
+  Лицензия: CC BY-SA 4.0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:%D0%A2%D0%B5%D0%B0%D1%82%D1%80_%D0%BA%D1%83%D0%BA%D0%BE%D0%BB_%C2%AB%D0%AD%D0%BA%D0%B8%D1%8F%D1%82%C2%BB-1.jpg
+
+Файл на сайте: assets/img/kayyum-nasiri.jpg
+  Название: Kayyum Nasiri 1.jpg
+  Автор: Айгөл-Зара
+  Лицензия: CC BY-SA 4.0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Kayyum_Nasiri_1.jpg
+
+Файл на сайте: assets/img/nasiri-house.jpg
+  Название: House 13 in the Kayum Nasyri Street (Kazan).jpg
+  Автор: Reda Kerbush
+  Лицензия: CC BY-SA 4.0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:House_13_in_the_Kayum_Nasyri_Street_(Kazan).jpg
+
+Файл на сайте: assets/img/sadri-maksudi.jpg
+  Название: Sadri Maksudi monument, Kazan (2016-12-07) 03.jpg
+  Автор: Рустем Кадыров
+  Лицензия: CC BY 4.0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Sadri_Maksudi_monument,_Kazan_(2016-12-07)_03.jpg
+
+Файл на сайте: assets/img/isanbayev-house.jpg
+  Название: Дом Исанбаевых.jpg
+  Автор: Anisantha
+  Лицензия: CC BY-SA 4.0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BC_%D0%98%D1%81%D0%B0%D0%BD%D0%B1%D0%B0%D0%B5%D0%B2%D1%8B%D1%85.jpg
+
+Файл на сайте: assets/img/mergasov-house.jpg
+  Название: Мергасовский дом (г. Казань) IMG 6894.jpg
+  Автор: AlixSaz
+  Лицензия: CC BY-SA 4.0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B5%D1%80%D0%B3%D0%B0%D1%81%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%B4%D0%BE%D0%BC_(%D0%B3._%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%8C)_IMG_6894.jpg
+
+Файл на сайте: assets/img/tuqai-street.jpg
+  Название: Tuqai street, house 5, in Kazan.jpg
+  Автор: Reda Kerbush
+  Лицензия: CC BY-SA 4.0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Tuqai_street,_house_5,_in_Kazan.jpg
+
+Файл на сайте: assets/img/hadi-taktash.jpg
+  Название: The last photo of the poet Hadi Taktash.jpg
+  Автор: https://kitaphane.tatarstan.ru/taktash/photo.htm
+  Лицензия: CC BY 4.0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:The_last_photo_of_the_poet_Hadi_Taktash.jpg
+
+Файл на сайте: assets/img/fanis-yarullin.jpg
+  Название: Poet Fanis Yarullin.jpg
+  Автор: Unknown authorUnknown author
+  Лицензия: CC BY 4.0
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Poet_Fanis_Yarullin.jpg
+
+Файл на сайте: assets/img/sadretdin-maksudov.jpeg
+  Название: Sadretdin Maksudov.jpeg
+  Автор: Фотография ателье Буллы
+  Лицензия: Public domain
+  Страница на Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Sadretdin_Maksudov.jpeg
