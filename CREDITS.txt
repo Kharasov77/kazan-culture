@@ -5,146 +5,39 @@
 В опубликованной версии сайта изображения загружаются напрямую с Wikimedia Commons;
 в локальной сборке те же файлы лежат в папке img/ (ширина до 1600 px, JPEG, качество 80).
 
-architecture_01.jpg — Стены и башни Казанского кремля
-  Автор: Ulaisaeva · Лицензия: CC BY-SA 4.0
-  https://commons.wikimedia.org/wiki/File:%D0%A1%D1%82%D0%B5%D0%BD%D1%8B_%D0%B8_%D0%B1%D0%B0%D1%88%D0%BD%D0%B8_%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%8C_8.jpg
-
-architecture_02.jpg — Казанский кремль (2020)
-  Автор: Vyacheslav Kirillin · Лицензия: CC BY-SA 4.0
-  https://commons.wikimedia.org/wiki/File:Kazan_Kremlin_(2020-12-10)_09.jpg
-
-architecture_03.jpg — Казанский кремль, панорама
-  Автор: Айрат Хайруллин · Лицензия: CC BY 3.0
-  https://commons.wikimedia.org/wiki/File:Kazan_Kremlin_-_panoramio_(6).jpg
-
-architecture_04.jpg — Главный корпус КГУ
-  Автор: Engelberthumperdink · Лицензия: CC BY-SA 4.0
-  https://commons.wikimedia.org/wiki/File:Kazan_University_main_building_(2021-03-05)_05.jpg
-
-architecture_05.jpg — Ансамбль Казанского университета
-  Автор: Mike1979 Russia · Лицензия: CC BY-SA 3.0
-  https://commons.wikimedia.org/wiki/File:Kazan_Ensemble_of_Kazan_University_2024-07-14_1619.jpg
-
-crafts_01.jpg — Калфак (тюркский головной убор)
-  Автор: Basak · Лицензия: CC BY-SA 4.0
-  https://commons.wikimedia.org/wiki/File:Kalpak_(K%C4%B1rg%C4%B1z).jpg
-
-crafts_02.jpg — Головные уборы Республики Татарстан
-  Автор: Stamp issuing authority - MARKA Publishing & Trading Centre. Printer - Association GOZNAK of the Ministry of Finance of · Лицензия: Public domain
-  https://commons.wikimedia.org/wiki/File:Head_dresses_of_the_Republic_of_Tatarstan.jpg
-
-crafts_03.jpg — Орнамент Муаззам Урду
-  Автор: фото Qypchak · Лицензия: CC BY-SA 3.0
-  https://commons.wikimedia.org/wiki/File:%D0%9E%D1%80%D0%BD%D0%B0%D0%BC%D0%B5%D0%BD%D1%82_%D0%9C%D1%83%D0%B0%D0%B7%D0%B7%D0%B0%D0%BC_%D0%A3%D1%80%D0%B4%D1%83.jpg
-
-crafts_04.jpg — Керамика артели «Татарстан»
-  Автор: Vyacheslav Kirillin · Лицензия: CC BY-SA 4.0
-  https://commons.wikimedia.org/wiki/File:Tatarstan_artel_ceramics_(2023-11-15)_01.jpg
-
-cuisine_01.jpg — Очпочмак
-  Автор: Vyacheslav Kirillin · Лицензия: CC BY-SA 4.0
-  https://commons.wikimedia.org/wiki/File:Ochpochmak_(2024-04-22).jpg
-
-cuisine_02.jpg — Чак-чак
-  Автор: Vyacheslav Kirillin · Лицензия: CC BY-SA 4.0
-  https://commons.wikimedia.org/wiki/File:Chak-chak_(2024-04-22).jpg
-
-cuisine_03.jpg — Ит бэлеш (1)
-  Автор: Vyacheslav Kirillin · Лицензия: CC BY-SA 4.0
-  https://commons.wikimedia.org/wiki/File:It_baleshe_(2024-04-22)_01.jpg
-
-cuisine_04.jpg — Губадия
-  Автор: Vyacheslav Kirillin · Лицензия: CC BY-SA 4.0
-  https://commons.wikimedia.org/wiki/File:Gobadiya_(2024-04-22).jpg
-
-cuisine_05.jpg — Эчпочмак (кофейня)
-  Автор: Alexander V. Solomin · Лицензия: CC BY-SA 4.0
-  https://commons.wikimedia.org/wiki/File:Echpochmak_cafe_Moscow.jpg
-
-cuisine_06.jpg — Казанский калмык
-  Автор: Vyacheslav Kirillin · Лицензия: CC BY-SA 4.0
-  https://commons.wikimedia.org/wiki/File:Kazan_kabartmasy_(2024-04-22).jpg
-
-festivals_01.jpg — Игра на Сабантуе
-  Автор: Игорь Улитин · Лицензия: CC BY-SA 4.0
-  https://commons.wikimedia.org/wiki/File:%D0%98%D0%B3%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A1%D0%B0%D0%B1%D0%B0%D0%BD%D1%82%D1%83%D0%B5.jpg
-
-festivals_02.jpg — Группа в татарских национальных костюмах на Сабантуе
-  Автор: Graphique38 · Лицензия: CC BY 4.0
-  https://commons.wikimedia.org/wiki/File:Group_in_Tatar_national_costumes_at_Sabantuy,_Pavlodar.jpg
-
-festivals_03.jpg — Обряд «Шашу» на Сабантуе
-  Автор: Graphique38 · Лицензия: CC BY 4.0
-  https://commons.wikimedia.org/wiki/File:Woman_performing_Shashu_ritual_at_Sabantuy,_Pavlodar.jpg
-
-festivals_04.jpg — Масленичные блины
-  Автор: Anastasiya Lvova · Лицензия: CC BY-SA 4.0
-  https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%81%D0%BB%D0%B5%D0%BD%D0%B8%D1%87%D0%BD%D1%8B%D0%B5_%D0%B1%D0%BB%D0%B8%D0%BD%D1%8B.jpg
-
-festivals_05.jpg — Блины на Масленицу
-  Автор: Екатерина Борисова · Лицензия: CC BY-SA 4.0
-  https://commons.wikimedia.org/wiki/File:%D0%91%D0%BB%D0%B8%D0%BD%D1%8B_%D0%BD%D0%B0_%D0%BC%D0%B0%D1%81%D0%BB%D0%B5%D0%BD%D0%B8%D1%86%D1%83_01.jpg
-
-history_01.jpg — Взятие Казани Иваном Грозным (Угрюмов)
-  Автор: Grigory Ugryumov · Лицензия: Public domain
-  https://commons.wikimedia.org/wiki/File:Capture_of_Kazan,_Ivan_the_Terrible_(Grigoriy_Ugryumov).jpg
-
-history_02.jpg — Бату-хан на троне (Рашид ад-Дин)
-  Автор: Rashid al-Din Hamadani · Лицензия: Public domain
-  https://commons.wikimedia.org/wiki/File:Batu_Khan_on_the_Throne_by_Rashid_al-Din_(cropped).jpg
-
-history_03.jpg — Карта Волжского Булгарского улуса
-  Автор: Общественное достояние (карта в Викискладе) · Лицензия: Public domain
-  https://commons.wikimedia.org/wiki/File:Bulgarian_ulus_-_ru.svg
-
-history_04.jpg — Джанибек-хан (1375)
-  Автор: Не указан на странице файла · Лицензия: Public domain
-  https://commons.wikimedia.org/wiki/File:%D0%94%D0%B6%D0%B0%D0%BD%D0%B8%D0%B1%D0%B5%D0%BA_%D1%85%D0%B0%D0%BD_1375.png
-
-history_05.jpg — Золотая Орда в Каталонском атласе
-  Автор: Cresques Abraham · Лицензия: Public domain
-  https://commons.wikimedia.org/wiki/File:Golden_Horde_in_the_Catalon_Atlas_(1375).jpg
-
-index_01.jpg — Ночная панорама Казани с высоты
-  Автор: Artem Svetlov from Moscow, Russia · Лицензия: CC BY 2.0
-  https://commons.wikimedia.org/wiki/File:Kazan_city_night_aerial_view_southboubd_(16862948046).jpg
-
-index_02.jpg — Портрет Габдуллы Тукая
-  Автор: Не указан на странице файла · Лицензия: Public domain
-  https://commons.wikimedia.org/wiki/File:Tuqay_portrait.jpg
-
-index_03.jpg — Муса Джалиль, 1930-е
-  Автор: Не указан на странице файла · Лицензия: Public domain
-  https://commons.wikimedia.org/wiki/File:Musa_Dzhalil,_1930s.jpg
-
-index_04.jpg — Каюм Насыри (портрет)
-  Автор: Айгөл-Зара · Лицензия: CC BY-SA 4.0
-  https://commons.wikimedia.org/wiki/File:Kayyum_Nasiri.jpg
-
-index_05.jpg — Небесный глобус Каюма Насыри (1)
-  Автор: Vyacheslav Kirillin · Лицензия: CC BY-SA 4.0
-  https://commons.wikimedia.org/wiki/File:Kayum_Nasyri_celestial_globe_(2021-05-11)_01.jpg
-
-index_06.jpg — Небесный глобус Каюма Насыри (2)
-  Автор: Vyacheslav Kirillin · Лицензия: CC BY-SA 4.0
-  https://commons.wikimedia.org/wiki/File:Kayum_Nasyri_celestial_globe_(2021-05-11)_02.jpg
-
-religion_01.jpg — Интерьер мечети Марджани
-  Автор: Vyacheslav Kirillin · Лицензия: CC BY-SA 4.0
-  https://commons.wikimedia.org/wiki/File:Marjani_Mosque_interior_(2024-04-01)_09.jpg
-
-religion_02.jpg — Интерьер мечети Миргазиян
-  Автор: Vyacheslav Kirillin · Лицензия: CC BY-SA 4.0
-  https://commons.wikimedia.org/wiki/File:Mirgaziyan_Mosque_interior_(2023-06-13)_21.jpg
-
-religion_03.jpg — Казанский собор (собор Божией Матери)
-  Автор: Alexey Elfimov · Лицензия: CC BY-SA 3.0
-  https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_Kazan_Cathedral_(44122650).jpeg
-
-religion_04.jpg — Церковь Одигитрии в Казани
-  Автор: Михаил Фролов · Лицензия: CC BY 4.0
-  https://commons.wikimedia.org/wiki/File:Church_of_Image_of_Edessa,_Kazan_(2025-07-15)_04.jpg
-
-religion_05.jpg — Ночной Казанский театр
-  Автор: Лечение наркомании · Лицензия: CC0
-  https://commons.wikimedia.org/wiki/File:Night_Kazan_Theatre_(186403567).jpeg
+architecture_01.jpg — Стены и башни Казанского кремля | Автор: Ulaisaeva | Лицензия: CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:%D0%A1%D1%82%D0%B5%D0%BD%D1%8B_%D0%B8_%D0%B1%D0%B0%D1%88%D0%BD%D0%B8_%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%8C_8.jpg
+architecture_02.jpg — Казанский кремль (2020) | Автор: Vyacheslav Kirillin | Лицензия: CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Kazan_Kremlin_(2020-12-10)_09.jpg
+architecture_03.jpg — Казанский кремль, панорама | Автор: Айрат Хайруллин | Лицензия: CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Kazan_Kremlin_-_panoramio_(6).jpg
+architecture_04.jpg — Главный корпус КГУ | Автор: Engelberthumperdink | Лицензия: CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Kazan_University_main_building_(2021-03-05)_05.jpg
+architecture_05.jpg — Ансамбль Казанского университета | Автор: Mike1979 Russia | Лицензия: CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Kazan_Ensemble_of_Kazan_University_2024-07-14_1619.jpg
+crafts_01.jpg — Калфак (тюркский головной убор) | Автор: Basak | Лицензия: CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Kalpak_(K%C4%B1rg%C4%B1z).jpg
+crafts_02.jpg — Головные уборы Республики Татарстан | Автор: Stamp issuing authority - MARKA Publishing & Trading Centre. Printer - Association GOZNAK of the Ministry of Finance of | Лицензия: Public domain | https://commons.wikimedia.org/wiki/File:Head_dresses_of_the_Republic_of_Tatarstan.jpg
+crafts_03.jpg — Орнамент Муаззам Урду | Автор: фото Qypchak | Лицензия: CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:%D0%9E%D1%80%D0%BD%D0%B0%D0%BC%D0%B5%D0%BD%D1%82_%D0%9C%D1%83%D0%B0%D0%B7%D0%B7%D0%B0%D0%BC_%D0%A3%D1%80%D0%B4%D1%83.jpg
+crafts_04.jpg — Керамика артели «Татарстан» | Автор: Vyacheslav Kirillin | Лицензия: CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Tatarstan_artel_ceramics_(2023-11-15)_01.jpg
+cuisine_01.jpg — Очпочмак | Автор: Vyacheslav Kirillin | Лицензия: CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Ochpochmak_(2024-04-22).jpg
+cuisine_02.jpg — Чак-чак | Автор: Vyacheslav Kirillin | Лицензия: CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Chak-chak_(2024-04-22).jpg
+cuisine_03.jpg — Ит бэлеш (1) | Автор: Vyacheslav Kirillin | Лицензия: CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:It_baleshe_(2024-04-22)_01.jpg
+cuisine_04.jpg — Губадия | Автор: Vyacheslav Kirillin | Лицензия: CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Gobadiya_(2024-04-22).jpg
+cuisine_05.jpg — Эчпочмак (кофейня) | Автор: Alexander V. Solomin | Лицензия: CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Echpochmak_cafe_Moscow.jpg
+cuisine_06.jpg — Казанский калмык | Автор: Vyacheslav Kirillin | Лицензия: CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Kazan_kabartmasy_(2024-04-22).jpg
+festivals_01.jpg — Игра на Сабантуе | Автор: Игорь Улитин | Лицензия: CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:%D0%98%D0%B3%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A1%D0%B0%D0%B1%D0%B0%D0%BD%D1%82%D1%83%D0%B5.jpg
+festivals_02.jpg — Группа в татарских национальных костюмах на Сабантуе | Автор: Graphique38 | Лицензия: CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Group_in_Tatar_national_costumes_at_Sabantuy,_Pavlodar.jpg
+festivals_03.jpg — Обряд «Шашу» на Сабантуе | Автор: Graphique38 | Лицензия: CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Woman_performing_Shashu_ritual_at_Sabantuy,_Pavlodar.jpg
+festivals_04.jpg — Масленичные блины | Автор: Anastasiya Lvova | Лицензия: CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%81%D0%BB%D0%B5%D0%BD%D0%B8%D1%87%D0%BD%D1%8B%D0%B5_%D0%B1%D0%BB%D0%B8%D0%BD%D1%8B.jpg
+festivals_05.jpg — Блины на Масленицу | Автор: Екатерина Борисова | Лицензия: CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:%D0%91%D0%BB%D0%B8%D0%BD%D1%8B_%D0%BD%D0%B0_%D0%BC%D0%B0%D1%81%D0%BB%D0%B5%D0%BD%D0%B8%D1%86%D1%83_01.jpg
+history_01.jpg — Взятие Казани Иваном Грозным (Угрюмов) | Автор: Grigory Ugryumov | Лицензия: Public domain | https://commons.wikimedia.org/wiki/File:Capture_of_Kazan,_Ivan_the_Terrible_(Grigoriy_Ugryumov).jpg
+history_02.jpg — Бату-хан на троне (Рашид ад-Дин) | Автор: Rashid al-Din Hamadani | Лицензия: Public domain | https://commons.wikimedia.org/wiki/File:Batu_Khan_on_the_Throne_by_Rashid_al-Din_(cropped).jpg
+history_03.jpg — Карта Волжского Булгарского улуса | Автор: Общественное достояние (карта в Викискладе) | Лицензия: Public domain | https://commons.wikimedia.org/wiki/File:Bulgarian_ulus_-_ru.svg
+history_04.jpg — Джанибек-хан (1375) | Автор: Не указан на странице файла | Лицензия: Public domain | https://commons.wikimedia.org/wiki/File:%D0%94%D0%B6%D0%B0%D0%BD%D0%B8%D0%B1%D0%B5%D0%BA_%D1%85%D0%B0%D0%BD_1375.png
+history_05.jpg — Золотая Орда в Каталонском атласе | Автор: Cresques Abraham | Лицензия: Public domain | https://commons.wikimedia.org/wiki/File:Golden_Horde_in_the_Catalan_Atlas_(1375).jpg
+index_01.jpg — Ночная панорама Казани с высоты | Автор: Artem Svetlov from Moscow, Russia | Лицензия: CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Kazan_city_night_aerial_view_southboubd_(16862948046).jpg
+index_02.jpg — Портрет Габдуллы Тукая | Автор: Не указан на странице файла | Лицензия: Public domain | https://commons.wikimedia.org/wiki/File:Tuqay_portrait.jpg
+index_03.jpg — Муса Джалиль, 1930-е | Автор: Не указан на странице файла | Лицензия: Public domain | https://commons.wikimedia.org/wiki/File:Musa_Dzhalil,_1930s.jpg
+index_04.jpg — Каюм Насыри (портрет) | Автор: Айгөл-Зара | Лицензия: CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Kayyum_Nasiri.jpg
+index_05.jpg — Небесный глобус Каюма Насыри (1) | Автор: Vyacheslav Kirillin | Лицензия: CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Kayum_Nasyri_celestial_globe_(2021-05-11)_01.jpg
+index_06.jpg — Небесный глобус Каюма Насыри (2) | Автор: Vyacheslav Kirillin | Лицензия: CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Kayum_Nasyri_celestial_globe_(2021-05-11)_02.jpg
+religion_01.jpg — Интерьер мечети Марджани | Автор: Vyacheslav Kirillin | Лицензия: CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Marjani_Mosque_interior_(2024-04-01)_09.jpg
+religion_02.jpg — Интерьер мечети Миргазиян | Автор: Vyacheslav Kirillin | Лицензия: CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Mirgaziyan_Mosque_interior_(2023-06-13)_21.jpg
+religion_03.jpg — Казанский собор (собор Божией Матери) | Автор: Alexey Elfimov | Лицензия: CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_Kazan_Cathedral_(44122650).jpeg
+religion_04.jpg — Церковь Одигитрии в Казани | Автор: Михаил Фролов | Лицензия: CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Church_of_Image_of_Edessa,_Kazan_(2025-07-15)_04.jpg
+religion_05.jpg — Ночной Казанский театр | Автор: Лечение наркомании | Лицензия: CC0 | https://commons.wikimedia.org/wiki/File:Night_Kazan_Theatre_(186403567).jpeg
