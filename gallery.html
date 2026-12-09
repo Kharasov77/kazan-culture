@@ -1,138 +1,98 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Галерея: фотографии Казани, праздников, кухни и промыслов</title>
-<meta name="description" content="Фотогалерея: Казанский Кремль, улицы Казани, Сабантуй, Масленица, татарские блюда, народные промыслы, музеи и портреты деятелей культуры.">
-<link rel="stylesheet" href="styles.css">
+<title>Галерея: фотографии Казани с Wikimedia Commons</title>
+<meta name="description" content="Галерея фотографий Казани: кремль, мечети, праздники, кухня и промыслы. У каждого изображения автор, лицензия и ссылка на Wikimedia Commons.">
+<meta name="author" content="Карим Харасов">
+<meta property="og:title" content="Галерея: фотографии Казани с Wikimedia Commons">
+<meta property="og:description" content="Галерея фотографий Казани: кремль, мечети, праздники, кухня и промыслы. У каждого изображения автор, лицензия и ссылка на Wikimedia Commons.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Playfair+Display:wght@600;700&amp;display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="site-header">
-  <div class="wrap header-inner">
-    <a class="brand" href="index.html">
-      <span class="brand-mark">К</span>
-      <span class="brand-text"><strong>Казань и Татарстан</strong><span>культура и традиции</span></span>
-    </a>
-    <nav class="main-nav" aria-label="Основное меню">
-      <ul>
-        <li><a href="index.html">Главная</a></li>
-        <li><a href="history.html">История</a></li>
-        <li><a href="traditions.html">Традиции</a></li>
-        <li><a href="kitchen.html">Кухня</a></li>
-        <li><a href="crafts.html">Промыслы</a></li>
-        <li><a href="art.html">Искусство</a></li>
-        <li><a href="people.html">Люди</a></li>
-        <li><a href="gallery.html" aria-current="page">Галерея</a></li>
-      </ul>
-    </nav>
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">Казань <span>·</span> культура</a>
+    <nav class="navlinks" id="navlinks"><a href="index.html">Главная</a><a href="history.html">История</a><a href="architecture.html">Архитектура</a><a href="religion.html">Религия</a><a href="festivals.html">Праздники</a><a href="cuisine.html">Кухня</a><a href="crafts.html">Промыслы</a><a href="gallery.html" class="active">Галерея</a></nav>
+    <button class="burger" id="burger" aria-label="Меню">☰</button>
   </div>
 </header>
-
 <main>
-<section class="page-head">
-  <div class="wrap">
-    <div class="breadcrumb"><a href="index.html">Главная</a> → Галерея</div>
-    <h1>Галерея</h1>
-    <p>Фотографии Казани, татарских праздников, блюд и промыслов. Все снимки сделаны авторами, передавшими их в общественное достояние через Wikimedia Commons, и публикуются на свободных лицензиях.</p>
-  </div>
-</section>
+<div class="wrap reveal"><p class="kicker">Галерея</p><h1>Фотографии</h1><p class="lead">Все изображения сайта с указанием автора, лицензии и ссылки на страницу файла в Викискладе. Используйте фильтр, чтобы выбрать раздел.</p></div>
+<div class="wrap">
+  <div class="filters"><button class="fbtn active" data-f="all">Все</button><button class="fbtn" data-f="index">Главная</button><button class="fbtn" data-f="history">История</button><button class="fbtn" data-f="architecture">Архитектура</button><button class="fbtn" data-f="religion">Религия</button><button class="fbtn" data-f="festivals">Праздники</button><button class="fbtn" data-f="cuisine">Кухня</button><button class="fbtn" data-f="crafts">Промыслы</button></div>
+  <div class="gal" id="gal"></div>
+<script>
+var GAL=[
+{"s":"index","sn":"Главная","f":"Kazan_city_night_aerial_view_southboubd_(16862948046).jpg","l":"Ночная панорама Казани с высоты","a":"Artem Svetlov from Moscow, Russia","lic":"CC BY 2.0"},
+{"s":"index","sn":"Главная","f":"Tuqay_portrait.jpg","l":"Портрет Габдуллы Тукая","a":"Не указан на странице файла","lic":"Public domain"},
+{"s":"index","sn":"Главная","f":"Musa_Dzhalil,_1930s.jpg","l":"Муса Джалиль, 1930-е","a":"Не указан на странице файла","lic":"Public domain"},
+{"s":"index","sn":"Главная","f":"Kayyum_Nasiri.jpg","l":"Каюм Насыри (портрет)","a":"Айгөл-Зара","lic":"CC BY-SA 4.0"},
+{"s":"index","sn":"Главная","f":"Kayum_Nasyri_celestial_globe_(2021-05-11)_01.jpg","l":"Небесный глобус Каюма Насыри (1)","a":"Vyacheslav Kirillin","lic":"CC BY-SA 4.0"},
+{"s":"index","sn":"Главная","f":"Kayum_Nasyri_celestial_globe_(2021-05-11)_02.jpg","l":"Небесный глобус Каюма Насыри (2)","a":"Vyacheslav Kirillin","lic":"CC BY-SA 4.0"},
+{"s":"history","sn":"История","f":"Capture_of_Kazan,_Ivan_the_Terrible_(Grigoriy_Ugryumov).jpg","l":"Взятие Казани Иваном Грозным (Угрюмов)","a":"Grigory Ugryumov","lic":"Public domain"},
+{"s":"history","sn":"История","f":"Batu_Khan_on_the_Throne_by_Rashid_al-Din_(cropped).jpg","l":"Бату-хан на троне (Рашид ад-Дин)","a":"Rashid al-Din Hamadani","lic":"Public domain"},
+{"s":"history","sn":"История","f":"Джанибек_хан_1375.png","l":"Джанибек-хан (1375)","a":"Не указан на странице файла","lic":"Public domain"},
+{"s":"history","sn":"История","f":"Golden_Horde_in_the_Catalan_Atlas_(1375).jpg","l":"Золотая Орда в Каталонском атласе","a":"Cresques Abraham","lic":"Public domain"},
+{"s":"architecture","sn":"Архитектура","f":"Стены_и_башни_Казань_8.jpg","l":"Стены и башни Казанского кремля","a":"Ulaisaeva","lic":"CC BY-SA 4.0"},
+{"s":"architecture","sn":"Архитектура","f":"Kazan_Kremlin_(2020-12-10)_09.jpg","l":"Казанский кремль (2020)","a":"Vyacheslav Kirillin","lic":"CC BY-SA 4.0"},
+{"s":"architecture","sn":"Архитектура","f":"Kazan_Kremlin_-_panoramio_(6).jpg","l":"Казанский кремль, панорама","a":"Айрат Хайруллин","lic":"CC BY 3.0"},
+{"s":"architecture","sn":"Архитектура","f":"Kazan_University_main_building_(2021-03-05)_05.jpg","l":"Главный корпус КГУ","a":"Engelberthumperdink","lic":"CC BY-SA 4.0"},
+{"s":"architecture","sn":"Архитектура","f":"Kazan_Ensemble_of_Kazan_University_2024-07-14_1619.jpg","l":"Ансамбль Казанского университета","a":"Mike1979 Russia","lic":"CC BY-SA 3.0"},
+{"s":"religion","sn":"Религия","f":"Marjani_Mosque_interior_(2024-04-01)_09.jpg","l":"Интерьер мечети Марджани","a":"Vyacheslav Kirillin","lic":"CC BY-SA 4.0"},
+{"s":"religion","sn":"Религия","f":"Mirgaziyan_Mosque_interior_(2023-06-13)_21.jpg","l":"Интерьер мечети Миргазиян","a":"Vyacheslav Kirillin","lic":"CC BY-SA 4.0"},
+{"s":"religion","sn":"Религия","f":"Казанский_собор_Kazan_Cathedral_(44122650).jpeg","l":"Казанский собор (собор Божией Матери)","a":"Alexey Elfimov","lic":"CC BY-SA 3.0"},
+{"s":"religion","sn":"Религия","f":"Church_of_Image_of_Edessa,_Kazan_(2025-07-15)_04.jpg","l":"Церковь Одигитрии в Казани","a":"Михаил Фролов","lic":"CC BY 4.0"},
+{"s":"religion","sn":"Религия","f":"Night_Kazan_Theatre_(186403567).jpeg","l":"Ночной Казанский театр","a":"Лечение наркомании","lic":"CC0"},
+{"s":"festivals","sn":"Праздники","f":"Игра_на_Сабантуе.jpg","l":"Игра на Сабантуе","a":"Игорь Улитин","lic":"CC BY-SA 4.0"},
+{"s":"festivals","sn":"Праздники","f":"Group_in_Tatar_national_costumes_at_Sabantuy,_Pavlodar.jpg","l":"Группа в татарских национальных костюмах на Сабантуе","a":"Graphique38","lic":"CC BY 4.0"},
+{"s":"festivals","sn":"Праздники","f":"Woman_performing_Shashu_ritual_at_Sabantuy,_Pavlodar.jpg","l":"Обряд «Шашу» на Сабантуе","a":"Graphique38","lic":"CC BY 4.0"},
+{"s":"festivals","sn":"Праздники","f":"Масленичные_блины.jpg","l":"Масленичные блины","a":"Anastasiya Lvova","lic":"CC BY-SA 4.0"},
+{"s":"festivals","sn":"Праздники","f":"Блины_на_масленицу_01.jpg","l":"Блины на Масленицу","a":"Екатерина Борисова","lic":"CC BY-SA 4.0"},
+{"s":"cuisine","sn":"Кухня","f":"Ochpochmak_(2024-04-22).jpg","l":"Очпочмак","a":"Vyacheslav Kirillin","lic":"CC BY-SA 4.0"},
+{"s":"cuisine","sn":"Кухня","f":"Chak-chak_(2024-04-22).jpg","l":"Чак-чак","a":"Vyacheslav Kirillin","lic":"CC BY-SA 4.0"},
+{"s":"cuisine","sn":"Кухня","f":"It_baleshe_(2024-04-22)_01.jpg","l":"Ит бэлеш (1)","a":"Vyacheslav Kirillin","lic":"CC BY-SA 4.0"},
+{"s":"cuisine","sn":"Кухня","f":"Gobadiya_(2024-04-22).jpg","l":"Губадия","a":"Vyacheslav Kirillin","lic":"CC BY-SA 4.0"},
+{"s":"cuisine","sn":"Кухня","f":"Echpochmak_cafe_Moscow.jpg","l":"Эчпочмак (кофейня)","a":"Alexander V. Solomin","lic":"CC BY-SA 4.0"},
+{"s":"cuisine","sn":"Кухня","f":"Kazan_kabartmasy_(2024-04-22).jpg","l":"Казанский калмык","a":"Vyacheslav Kirillin","lic":"CC BY-SA 4.0"},
+{"s":"crafts","sn":"Промыслы","f":"Kalpak_(Kırgız).jpg","l":"Калфак (тюркский головной убор)","a":"Basak","lic":"CC BY-SA 4.0"},
+{"s":"crafts","sn":"Промыслы","f":"Head_dresses_of_the_Republic_of_Tatarstan.jpg","l":"Головные уборы Республики Татарстан","a":"Stamp issuing authority - MARKA Publishing & Trading Centre. Printer - Association GOZNAK of the Ministry of Finance of","lic":"Public domain"},
+{"s":"crafts","sn":"Промыслы","f":"Орнамент_Муаззам_Урду.jpg","l":"Орнамент Муаззам Урду","a":"фото Qypchak","lic":"CC BY-SA 3.0"},
+{"s":"crafts","sn":"Промыслы","f":"Tatarstan_artel_ceramics_(2023-11-15)_01.jpg","l":"Керамика артели «Татарстан»","a":"Vyacheslav Kirillin","lic":"CC BY-SA 4.0"},
+{"s":"history","sn":"История","f":"Bulgarian_ulus_-_ru.svg","l":"Карта Волжского Булгарского улуса","a":"Общественное достояние (карта в Викискладе)","lic":"Public domain"}
+];
+var g=document.getElementById("gal");
+GAL.forEach(function(it){
+  var fig=document.createElement("figure");fig.className="card gal-item";fig.setAttribute("data-sec",it.s);
+  var im=document.createElement("img");im.loading="lazy";im.decoding="async";
+  im.src="https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(it.f)+"?width=1600";
+  im.alt=it.l+" — раздел «"+it.sn+"», Казань";
+  var cap=document.createElement("div");cap.className="cap";
+  var h=document.createElement("h4");h.textContent=it.l;cap.appendChild(h);
+  var p=document.createElement("p");p.className="small";
+  p.textContent="Автор: "+it.a+" · Лицензия: "+it.lic+" · ";
+  var a=document.createElement("a");a.href="https://commons.wikimedia.org/wiki/File:"+encodeURI(it.f);a.target="_blank";a.rel="noopener noreferrer";a.textContent="Wikimedia Commons";
+  p.appendChild(a);cap.appendChild(p);fig.appendChild(im);fig.appendChild(cap);g.appendChild(fig);
+});
+</script>
+  <p class="small" style="padding:30px 0 60px">Общее число фотографий на сайте: 36. Под каждой — автор, лицензия и прямая ссылка на страницу файла в Wikimedia Commons.</p>
+</div>
 
-<section>
-  <div class="wrap">
-    <h2>Казань и её символы</h2>
-    <p class="section-lead">Кремль, улицы, музеи и театры — виды, по которым чаще всего узнают столицу Татарстана.</p>
-    <div class="gallery">
-      <figure><img src="assets/img/kremlin-panorama.jpg" alt="Панорама Казанского Кремля с колеса обозрения" loading="lazy"><figcaption>Казанский Кремль</figcaption></figure>
-      <figure><img src="assets/img/kazan-from-kremlin.jpg" alt="Вид на город Казань с высоты Кремля" loading="lazy"><figcaption>Город с высоты Кремля</figcaption></figure>
-      <figure><img src="assets/img/kazan-night.jpg" alt="Ночная панорама Казани с подсвеченными улицами" loading="lazy"><figcaption>Вечерняя Казань</figcaption></figure>
-      <figure><img src="assets/img/kazan-city-hall.jpg" alt="Здание городской ратуши Казани" loading="lazy"><figcaption>Городская ратуша</figcaption></figure>
-      <figure><img src="assets/img/bauman-street.jpg" alt="Пешеходная улица Баумана в Казани" loading="lazy"><figcaption>Улица Баумана</figcaption></figure>
-      <figure><img src="assets/img/annunciation-cathedral.jpg" alt="Благовещенский собор Казанского Кремля" loading="lazy"><figcaption>Благовещенский собор</figcaption></figure>
-      <figure><img src="assets/img/kul-sharif.jpg" alt="Мечеть Кул Шариф в Казанском Кремле" loading="lazy"><figcaption>Мечеть Кул Шариф</figcaption></figure>
-      <figure><img src="assets/img/spasskaya-tower.jpg" alt="Спасская башня Казанского Кремля" loading="lazy"><figcaption>Спасская башня</figcaption></figure>
-      <figure><img src="assets/img/cannon-yard.jpg" alt="Пушечный двор Казанского Кремля" loading="lazy"><figcaption>Пушечный двор</figcaption></figure>
-      <figure><img src="assets/img/soyembika-tower.jpg" alt="Башня Сююмбике в Казанском Кремле" loading="lazy"><figcaption>Башня Сююмбике</figcaption></figure>
-      <figure><img src="assets/img/sabantuy-costumes.jpg" alt="Группа в татарских национальных костюмах на Сабантуе" loading="lazy"><figcaption>Сабантуй: национальные костюмы</figcaption></figure>
-      <figure><img src="assets/img/sabantuy-1.jpg" alt="Соревнование по кёртәш — татарской борьбе на Сабантуе" loading="lazy"><figcaption>Кёртәш на Сабантуе</figcaption></figure>
-      <figure><img src="assets/img/sabantuy-ensemble.jpg" alt="Фольклорный ансамбль в традиционных костюмах на Сабантуе" loading="lazy"><figcaption>Фольклорный ансамбль</figcaption></figure>
-      <figure><img src="assets/img/sabantuy-shashu.jpg" alt="Женщина с подносом во время обряда на Сабантуе" loading="lazy"><figcaption>Обрядовый поднос на Сабантуе</figcaption></figure>
-      <figure><img src="assets/img/maslenitsa-1.jpg" alt="Празднование Масленицы в Казани на берегу Чёрного озера" loading="lazy"><figcaption>Масленица на Чёрном озере</figcaption></figure>
-      <figure><img src="assets/img/maslenitsa-2.jpg" alt="Зимние гуляния и ярмарка в дни Масленицы" loading="lazy"><figcaption>Масленичная ярмарка</figcaption></figure>
-      <figure><img src="assets/img/echpochmak.jpg" alt="Эчпочмак — татарский пирожок с мясом и картофелем" loading="lazy"><figcaption>Эчпочмак</figcaption></figure>
-      <figure><img src="assets/img/chak-chak-1.jpg" alt="Чак-чак с мёдным сиропом в керамической посуде" loading="lazy"><figcaption>Чак-чак</figcaption></figure>
-      <figure><img src="assets/img/chak-chak-2.jpg" alt="Чак-чак на тарелке — сладкое угощение татарского стола" loading="lazy"><figcaption>Чак-чак на тарелке</figcaption></figure>
-      <figure><img src="assets/img/chalap-2.jpg" alt="Сливочное масло и свежая выпечка на узорном столе" loading="lazy"><figcaption>Татарское застолье</figcaption></figure>
-      <figure><img src="assets/img/tatar-crafts.jpg" alt="Мастерская татарских народных промыслов" loading="lazy"><figcaption>Ремесленная мастерская</figcaption></figure>
-      <figure><img src="assets/img/tatar-jewellery.jpg" alt="Татарские серебряные украшения с чернью" loading="lazy"><figcaption>Ювелирное искусство</figcaption></figure>
-      <figure><img src="assets/img/tatar-dress.jpg" alt="Женский татарский праздничный костюм с золотой вышивкой" loading="lazy"><figcaption>Праздничный костюм</figcaption></figure>
-      <figure><img src="assets/img/tatar-craft-workshop.jpg" alt="Панно с золотым шитьём по ткани" loading="lazy"><figcaption>Золотое шитьё</figcaption></figure>
-      <figure><img src="assets/img/tatar-clothes-ufa.jpg" alt="Татарский костюм в музее археологии и этнографии" loading="lazy"><figcaption>Костюм в музее</figcaption></figure>
-      <figure><img src="assets/img/artel-ceramics.jpg" alt="Расписная керамика художественной артели Татарстана" loading="lazy"><figcaption>Керамика артели</figcaption></figure>
-      <figure><img src="assets/img/national-museum.jpg" alt="Здание Национального музея Республики Татарстан" loading="lazy"><figcaption>Национальный музей</figcaption></figure>
-      <figure><img src="assets/img/museum-fine-arts.jpg" alt="Государственный музей изобразительных искусств Татарстана" loading="lazy"><figcaption>Музей изобразительных искусств</figcaption></figure>
-      <figure><img src="assets/img/academy-of-sciences.jpg" alt="Здание Академии наук Республики Татарстан" loading="lazy"><figcaption>Академия наук</figcaption></figure>
-      <figure><img src="assets/img/ekiyat.jpg" alt="Татарский государственный театр кукол «Экият»" loading="lazy"><figcaption>Театр кукол «Экият»</figcaption></figure>
-      <figure><img src="assets/img/musa-dzhalil.jpg" alt="Портрет Мусы Джалиля" loading="lazy"><figcaption>Муса Джалиль</figcaption></figure>
-      <figure><img src="assets/img/kayyum-nasiri.jpg" alt="Портрет Каюма Насыри" loading="lazy"><figcaption>Каюм Насыри</figcaption></figure>
-      <figure><img src="assets/img/sadretdin-maksudov.jpeg" alt="Портрет Садретдина Максутова" loading="lazy"><figcaption>Садретдин Максутов</figcaption></figure>
-      <figure><img src="assets/img/sadri-maksudi.jpg" alt="Памятник Садри Мәрседи в Казани" loading="lazy"><figcaption>Памятник Садри Мәрседи</figcaption></figure>
-      <figure><img src="assets/img/tatar-alphabet.jpg" alt="Старинный татарский букварь «Әлефба»" loading="lazy"><figcaption>Татарский букварь</figcaption></figure>
-      <figure><img src="assets/img/nasiri-house.jpg" alt="Дом Каюма Насыри в Казани" loading="lazy"><figcaption>Дом Каюма Насыри</figcaption></figure>
-      <figure><img src="assets/img/isanbayev-house.jpg" alt="Старинный деревянный дом с резным крыльцом в Казани" loading="lazy"><figcaption>Дом с резным крыльцом</figcaption></figure>
-      <figure><img src="assets/img/mergasov-house.jpg" alt="Доходный дом Мергасова в Казани" loading="lazy"><figcaption>Дом Мергасова</figcaption></figure>
-      <figure><img src="assets/img/tuqai-street.jpg" alt="Дом на улице Габдуллы Тукая" loading="lazy"><figcaption>Улица Габдуллы Тукая</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<section style="background:var(--green-light)">
-  <div class="wrap">
-    <h2>Об изображениях</h2>
-    <div class="prose">
-      <p>Все фотографии на сайте взяты из открытого хранилища Викисклада (Wikimedia Commons) и распространяются на условиях свободных лицензий: Creative Commons с указанием авторства (CC BY), Creative Commons «Атрибуция — ShareAlike» (CC BY-SA), перевод в общественное достояние (CC0) или Public Domain. Точные авторы, лицензии и адреса страниц с исходными файлами перечислены в файле <a href="CREDITS.txt">CREDITS.txt</a>, который лежит рядом с сайтом и также доступен из подвала.</p>
-      <p>Благодаря свободным лицензиям сайт можно публиковать на статическом хостинге — например, на GitHub Pages — без дополнительных согласований. При повторном использовании материалов рекомендуется сохранять указание авторов в том виде, в каком оно дано в CREDITS.txt: это и требование лицензий CC BY и CC BY-SA, и простая дань уважения к людям, которые снимали эти кадры.</p>
-    </div>
-    <div class="next-links">
-      <a class="btn" href="index.html">Вернуться на главную</a>
-      <a class="btn ghost" href="traditions.html">К праздникам</a>
-    </div>
-  </div>
-</section>
 </main>
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="footer-grid">
-      <div>
-        <h4>Культура и традиции Казани и Татарстана</h4>
-        <p>Учебный статический сайт, подготовленный в рамках лабораторной работы №7 (часть 2) по дисциплине «Информационные технологии» на кафедре информатики Казанского федерального университета.</p>
-        <p style="margin-top:10px">Автор: студент Харасов Карим.</p>
-      </div>
-      <div>
-        <h4>Разделы</h4>
-        <ul>
-          <li><a href="index.html">Главная</a></li>
-          <li><a href="history.html">История</a></li>
-          <li><a href="traditions.html">Традиции</a></li>
-          <li><a href="kitchen.html">Кухня</a></li>
-          <li><a href="crafts.html">Промыслы</a></li>
-          <li><a href="art.html">Искусство</a></li>
-          <li><a href="people.html">Люди</a></li>
-          <li><a href="gallery.html">Галерея</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Материалы</h4>
-        <ul>
-          <li><a href="CREDITS.txt">Источники изображений и лицензии</a></li>
-          <li>Фотографии — Wikimedia Commons (CC BY, CC BY-SA, CC0, Public Domain)</li>
-          <li>Последнее обновление: <span id="upd"></span></li>
-        </ul>
-      </div>
+<footer class="site">
+  <div class="wrap footgrid">
+    <div>
+      <p><strong style="color:#EDE7DC">Казань · культура</strong><br>Учебный проект: культура и история Казани.<br>© 2026 Карим Харасов</p>
+      <p class="small">Изображения — Wikimedia Commons; авторство и лицензия указаны в подписях к фотографиям.</p>
     </div>
-    <div class="footer-bottom">© 2026 Харасов Карим. Сайт сделан вручную: чистый HTML5 и CSS, без сборки и серверных скриптов, все ссылки относительные.</div>
+    <div><p class="kicker">Разделы</p><p style="line-height:2"><a href="index.html">Главная</a><a href="history.html">История</a><a href="architecture.html">Архитектура</a><a href="religion.html">Религия</a><a href="festivals.html">Праздники</a><a href="cuisine.html">Кухня</a><a href="crafts.html">Промыслы</a><a href="gallery.html">Галерея</a></p></div>
+    <div><p class="kicker">Связь</p><p class="small">Иллюстрации: Wikimedia Commons (см. подписи).<br>Шрифты: Playfair Display, Inter.</p></div>
   </div>
 </footer>
-<script>document.getElementById('upd').textContent=new Date().toLocaleDateString('ru-RU');</script>
+<script src="main.js" defer></script>
 </body>
 </html>
