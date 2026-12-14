@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Галерея: фотографии Казани</title>
-<meta name="description" content="Галерея фотографий Казани: кремль, мечети, праздники, кухня и промыслы.">
+<meta name="description" content="Галерея фотографий Казани: кремль, мечети, праздники, кухня.">
 <meta name="author" content="Карим Харасов">
 <meta property="og:title" content="Галерея: фотографии Казани">
-<meta property="og:description" content="Галерея фотографий Казани: кремль, мечети, праздники, кухня и промыслы.">
+<meta property="og:description" content="Галерея фотографий Казани: кремль, мечети, праздники, кухня.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Playfair+Display:wght@600;700&amp;display=swap">
@@ -17,14 +17,14 @@
 <header class="site">
   <div class="wrap nav">
     <a class="brand" href="index.html">Казань <span>·</span> культура</a>
-    <nav class="navlinks" id="navlinks"><a href="index.html">Главная</a><a href="history.html">История</a><a href="architecture.html">Архитектура</a><a href="religion.html">Религия</a><a href="festivals.html">Праздники</a><a href="cuisine.html">Кухня</a><a href="crafts.html">Промыслы</a><a href="gallery.html" class="active">Галерея</a></nav>
+    <nav class="navlinks" id="navlinks"><a href="index.html">Главная</a><a href="history.html">История</a><a href="architecture.html">Архитектура</a><a href="religion.html">Религия</a><a href="festivals.html">Праздники</a><a href="cuisine.html">Кухня</a><a href="gallery.html" class="active">Галерея</a></nav>
     <button class="burger" id="burger" aria-label="Меню">☰</button>
   </div>
 </header>
 <main>
 <div class="wrap reveal"><p class="kicker">Галерея</p><h1>Фотографии</h1><p class="lead">Снимки Казани. Используйте фильтр, чтобы выбрать раздел.</p></div>
 <div class="wrap">
-  <div class="filters"><button class="fbtn active" data-f="all">Все</button><button class="fbtn" data-f="index">Главная</button><button class="fbtn" data-f="history">История</button><button class="fbtn" data-f="architecture">Архитектура</button><button class="fbtn" data-f="religion">Религия</button><button class="fbtn" data-f="festivals">Праздники</button><button class="fbtn" data-f="cuisine">Кухня</button><button class="fbtn" data-f="crafts">Промыслы</button></div>
+  <div class="filters"><button class="fbtn active" data-f="all">Все</button><button class="fbtn" data-f="index">Главная</button><button class="fbtn" data-f="history">История</button><button class="fbtn" data-f="architecture">Архитектура</button><button class="fbtn" data-f="religion">Религия</button><button class="fbtn" data-f="festivals">Праздники</button><button class="fbtn" data-f="cuisine">Кухня</button></div>
   <div class="gal" id="gal"></div>
 <script>
 var GAL=[
@@ -45,23 +45,15 @@ var GAL=[
 {"s": "architecture", "sn": "Архитектура", "src": "img/kulsharif_evening.jpg", "alt": "Казанский кремль вечером: подсвеченные башни, мечеть Кул Шариф и мосты через Волгу", "l": "Казанский кремль вечером."},
 {"s": "architecture", "sn": "Архитектура", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kazan_Ensemble_of_Kazan_University_2024-07-14_1619.jpg?width=1600", "alt": "Ансамбль зданий Казанского университета: главный корпус и окружающие корпуса", "l": "Ансамбль Казанского университета."},
 {"s": "architecture", "sn": "Архитектура", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kazan_University_main_building_%282021-03-05%29_05.jpg?width=1600", "alt": "Главный корпус Казанского федерального университета — белокаменный корпус в стиле русского ампира", "l": "Главный корпус КГУ."},
-{"s": "religion", "sn": "Религия", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mirgaziyan_Mosque_interior_%282023-06-13%29_21.jpg?width=1600", "alt": "Интерьер мечети Миргазиян: светлые стены, деревянные элементы и подсветка", "l": "Интерьер мечети Миргазиян."},
-{"s": "religion", "sn": "Религия", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Church_of_Image_of_Edessa%2C_Kazan_%282025-07-15%29_04.jpg?width=1600", "alt": "Церковь Одигитрии в Казани: православный храм с колокольней", "l": "Церковь Одигитрии в Казани."},
-{"s": "religion", "sn": "Религия", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_Kazan_Cathedral_%2844122650%29.jpeg?width=1600", "alt": "Казанский собор Божией Матери — православный храм, где хранится Казанская икона", "l": "Казанский собор (собор Божией Матери)."},
+{"s": "religion", "sn": "Религия", "src": "img/marjani.jpg", "alt": "Мечеть Марджани: белое здание с зелёной крышей и минаретом в Старом Татарском слободе", "l": "Мечеть Марджани в Старом Татарском слободе."},
+{"s": "religion", "sn": "Религия", "src": "img/mirgaziyan_interior.jpg", "alt": "Интерьер мечети Миргазиян: светлые стены, деревянные элементы и подсветка", "l": "Интерьер мечети Миргазиян."},
 {"s": "festivals", "sn": "Праздники", "src": "img/sabantuy_games.jpg", "alt": "Соревнования на Сабантуе: участники на поле, зрители и башни Кремля на заднем плане", "l": "Соревнования на Сабантуе."},
 {"s": "festivals", "sn": "Праздники", "src": "img/sabantuy_dance.jpg", "alt": "Три участника Сабантуя в татарских национальных костюмах под праздничными воротами", "l": "Участники в татарских костюмах."},
-{"s": "festivals", "sn": "Праздники", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Woman_performing_Shashu_ritual_at_Sabantuy%2C_Pavlodar.jpg?width=1600", "alt": "Обряд «Шашу» на Сабантуе: участница в национальном костюме с ленточными крыльями", "l": "Обряд «Шашу» на Сабантуе."},
-{"s": "festivals", "sn": "Праздники", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9C%D0%B0%D1%81%D0%BB%D0%B5%D0%BD%D0%B8%D1%87%D0%BD%D1%8B%D0%B5_%D0%B1%D0%BB%D0%B8%D0%BD%D1%8B.jpg?width=1600", "alt": "Масленичные блины: стопка блинов с зеленью и сметаной", "l": "Масленичные блины."},
-{"s": "festivals", "sn": "Праздники", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%91%D0%BB%D0%B8%D0%BD%D1%8B_%D0%BD%D0%B0_%D0%BC%D0%B0%D1%81%D0%BB%D0%B5%D0%BD%D0%B8%D1%86%D1%83_01.jpg?width=1600", "alt": "Блины на Масленицу: праздничная подача на столе", "l": "Блины на Масленицу."},
 {"s": "festivals", "sn": "Праздники", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%98%D0%B3%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A1%D0%B0%D0%B1%D0%B0%D0%BD%D1%82%D1%83%D0%B5.jpg?width=1600", "alt": "Игра на Сабантуе: праздничная культура и народные развлечения", "l": "Игра на Сабантуе."},
 {"s": "cuisine", "sn": "Кухня", "src": "img/echpochmak_triangle.jpg", "alt": "Эчпочмак: треугольные пирожки с защипанными краями на белом блюде", "l": "Эчпочмак."},
 {"s": "cuisine", "sn": "Кухня", "src": "img/belesh_round.jpg", "alt": "Бэлеш: круглый пирог с приподнятыми стенками и открытой начинкой из мяса и картофеля", "l": "Бэлеш в разрезе."},
 {"s": "cuisine", "sn": "Кухня", "src": "img/gubadiya.jpg", "alt": "Губадия: круглый пирог в разрезе с рисовым слоем и начинкой из сухофруктов", "l": "Губадия в разрезе."},
-{"s": "cuisine", "sn": "Кухня", "src": "img/chak_chak.jpg", "alt": "Чак-чак: золотистая горка кусочков теста в сиропе на белом блюде", "l": "Чак-чак."},
-{"s": "crafts", "sn": "Промыслы", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9E%D1%80%D0%BD%D0%B0%D0%BC%D0%B5%D0%BD%D1%82_%D0%9C%D1%83%D0%B0%D0%B7%D0%B7%D0%B0%D0%BC_%D0%A3%D1%80%D0%B4%D1%83.jpg?width=1600", "alt": "Орнамент Муаззам Урду: растительно-геометрический узор золотого шитья", "l": "Орнамент Муаззам Урду."},
-{"s": "crafts", "sn": "Промыслы", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kalpak_%28K%C4%B1rg%C4%B1z%29.jpg?width=1600", "alt": "Калфак — тюркский головной убор с вышитым верхом", "l": "Калфак (тюркский головной убор)."},
-{"s": "crafts", "sn": "Промыслы", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Head_dresses_of_the_Republic_of_Tatarstan.jpg?width=1600", "alt": "Головные уборы Республики Татарстан: музейная коллекция калфаков и других головных уборов", "l": "Головные уборы Республики Татарстан."},
-{"s": "crafts", "sn": "Промыслы", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tatarstan_artel_ceramics_%282023-11-15%29_01.jpg?width=1600", "alt": "Керамика артели «Татарстан»: декоративная посуда с татарским орнаментом", "l": "Керамика артели «Татарстан»."}
+{"s": "cuisine", "sn": "Кухня", "src": "img/chak_chak.jpg", "alt": "Чак-чак: золотистая горка кусочков теста в сиропе на белом блюде", "l": "Чак-чак."}
 ];
 var g=document.getElementById("gal");
 GAL.forEach(function(it){
@@ -73,7 +65,7 @@ GAL.forEach(function(it){
   fig.appendChild(im);fig.appendChild(cap);g.appendChild(fig);
 });
 </script>
-  <p class="small" style="padding:30px 0 60px">Фотографий в галерее: 34.</p>
+  <p class="small" style="padding:30px 0 60px">Фотографий в галерее: 26.</p>
 </div>
 
 </main>
@@ -83,7 +75,7 @@ GAL.forEach(function(it){
       <p><strong style="color:#EDE7DC">Казань · культура</strong><br>Учебный проект: культура и история Казани.<br>© 2026 Карим Харасов</p>
       <p class="small">Фотографии сделаны для этого проекта.</p>
     </div>
-    <div><p class="kicker">Разделы</p><p style="line-height:2"><a href="index.html">Главная</a><a href="history.html">История</a><a href="architecture.html">Архитектура</a><a href="religion.html">Религия</a><a href="festivals.html">Праздники</a><a href="cuisine.html">Кухня</a><a href="crafts.html">Промыслы</a><a href="gallery.html">Галерея</a></p></div>
+    <div><p class="kicker">Разделы</p><p style="line-height:2"><a href="index.html">Главная</a><a href="history.html">История</a><a href="architecture.html">Архитектура</a><a href="religion.html">Религия</a><a href="festivals.html">Праздники</a><a href="cuisine.html">Кухня</a><a href="gallery.html">Галерея</a></p></div>
     <div><p class="kicker">Связь</p><p class="small">Шрифты: Playfair Display, Inter.</p></div>
   </div>
 </footer>
