@@ -22,7 +22,7 @@
   </div>
 </header>
 <main>
-<div class="wrap reveal"><p class="kicker">Галерея</p><h1>Фотографии</h1><p class="lead">Снимки Казани, сделанные для этого проекта, и изображения из Викисклада. Используйте фильтр, чтобы выбрать раздел.</p></div>
+<div class="wrap reveal"><p class="kicker">Галерея</p><h1>Фотографии</h1><p class="lead">Снимки Казани. Используйте фильтр, чтобы выбрать раздел.</p></div>
 <div class="wrap">
   <div class="filters"><button class="fbtn active" data-f="all">Все</button><button class="fbtn" data-f="index">Главная</button><button class="fbtn" data-f="history">История</button><button class="fbtn" data-f="architecture">Архитектура</button><button class="fbtn" data-f="religion">Религия</button><button class="fbtn" data-f="festivals">Праздники</button><button class="fbtn" data-f="cuisine">Кухня</button><button class="fbtn" data-f="crafts">Промыслы</button></div>
   <div class="gal" id="gal"></div>
@@ -75,14 +75,10 @@ GAL.forEach(function(it){
   im.src=it.src;im.alt=it.alt;
   var cap=document.createElement("div");cap.className="cap";
   var h=document.createElement("h4");h.textContent=it.l;cap.appendChild(h);
-  var p=document.createElement("p");p.className="small";
-  if(it.own){p.textContent="Фото: Карим Харасов";}
-  else{p.textContent="Автор: "+it.a+" · Лицензия: "+it.lic+" · Wikimedia Commons";}
-  cap.appendChild(p);
   fig.appendChild(im);fig.appendChild(cap);g.appendChild(fig);
 });
 </script>
-  <p class="small" style="padding:30px 0 60px">Фотографий в галерее: 39. Часть снимков сделана для этого проекта, часть — из Викисклада.</p>
+  <p class="small" style="padding:30px 0 60px">Фотографий в галерее: 39.</p>
 </div>
 
 </main>
@@ -90,10 +86,10 @@ GAL.forEach(function(it){
   <div class="wrap footgrid">
     <div>
       <p><strong style="color:#EDE7DC">Казань · культура</strong><br>Учебный проект: культура и история Казани.<br>© 2026 Карим Харасов</p>
-      <p class="small">Фотографии сделаны для этого проекта; часть изображений — Wikimedia Commons, лицензии указаны в подписях.</p>
+      <p class="small">Фотографии сделаны для этого проекта.</p>
     </div>
     <div><p class="kicker">Разделы</p><p style="line-height:2"><a href="index.html">Главная</a><a href="history.html">История</a><a href="architecture.html">Архитектура</a><a href="religion.html">Религия</a><a href="festivals.html">Праздники</a><a href="cuisine.html">Кухня</a><a href="crafts.html">Промыслы</a><a href="gallery.html">Галерея</a></p></div>
-    <div><p class="kicker">Связь</p><p class="small">Иллюстрации: собственные съёмки и Wikimedia Commons (см. подписи).<br>Шрифты: Playfair Display, Inter.</p></div>
+    <div><p class="kicker">Связь</p><p class="small">Шрифты: Playfair Display, Inter.</p></div>
   </div>
 </footer>
 <script src="main.js" defer></script>
