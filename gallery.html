@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Галерея: фотографии Казани с Wikimedia Commons</title>
-<meta name="description" content="Галерея фотографий Казани: кремль, мечети, праздники, кухня и промыслы. У каждого изображения автор, лицензия и ссылка на Wikimedia Commons.">
+<title>Галерея: фотографии Казани</title>
+<meta name="description" content="Галерея фотографий Казани: кремль, мечети, праздники, кухня и промыслы.">
 <meta name="author" content="Карим Харасов">
-<meta property="og:title" content="Галерея: фотографии Казани с Wikimedia Commons">
-<meta property="og:description" content="Галерея фотографий Казани: кремль, мечети, праздники, кухня и промыслы. У каждого изображения автор, лицензия и ссылка на Wikimedia Commons.">
+<meta property="og:title" content="Галерея: фотографии Казани">
+<meta property="og:description" content="Галерея фотографий Казани: кремль, мечети, праздники, кухня и промыслы.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Playfair+Display:wght@600;700&amp;display=swap">
@@ -22,64 +22,67 @@
   </div>
 </header>
 <main>
-<div class="wrap reveal"><p class="kicker">Галерея</p><h1>Фотографии</h1><p class="lead">Все изображения сайта с указанием автора, лицензии и ссылки на страницу файла в Викискладе. Используйте фильтр, чтобы выбрать раздел.</p></div>
+<div class="wrap reveal"><p class="kicker">Галерея</p><h1>Фотографии</h1><p class="lead">Снимки Казани, сделанные для этого проекта, и изображения из Викисклада. Используйте фильтр, чтобы выбрать раздел.</p></div>
 <div class="wrap">
   <div class="filters"><button class="fbtn active" data-f="all">Все</button><button class="fbtn" data-f="index">Главная</button><button class="fbtn" data-f="history">История</button><button class="fbtn" data-f="architecture">Архитектура</button><button class="fbtn" data-f="religion">Религия</button><button class="fbtn" data-f="festivals">Праздники</button><button class="fbtn" data-f="cuisine">Кухня</button><button class="fbtn" data-f="crafts">Промыслы</button></div>
   <div class="gal" id="gal"></div>
 <script>
 var GAL=[
-{"s":"index","sn":"Главная","f":"Kazan_city_night_aerial_view_southboubd_(16862948046).jpg","l":"Ночная панорама Казани с высоты","a":"Artem Svetlov from Moscow, Russia","lic":"CC BY 2.0"},
-{"s":"index","sn":"Главная","f":"Tuqay_portrait.jpg","l":"Портрет Габдуллы Тукая","a":"Не указан на странице файла","lic":"Public domain"},
-{"s":"index","sn":"Главная","f":"Musa_Dzhalil,_1930s.jpg","l":"Муса Джалиль, 1930-е","a":"Не указан на странице файла","lic":"Public domain"},
-{"s":"index","sn":"Главная","f":"Kayyum_Nasiri.jpg","l":"Каюм Насыри (портрет)","a":"Айгөл-Зара","lic":"CC BY-SA 4.0"},
-{"s":"index","sn":"Главная","f":"Kayum_Nasyri_celestial_globe_(2021-05-11)_01.jpg","l":"Небесный глобус Каюма Насыри (1)","a":"Vyacheslav Kirillin","lic":"CC BY-SA 4.0"},
-{"s":"index","sn":"Главная","f":"Kayum_Nasyri_celestial_globe_(2021-05-11)_02.jpg","l":"Небесный глобус Каюма Насыри (2)","a":"Vyacheslav Kirillin","lic":"CC BY-SA 4.0"},
-{"s":"history","sn":"История","f":"Capture_of_Kazan,_Ivan_the_Terrible_(Grigoriy_Ugryumov).jpg","l":"Взятие Казани Иваном Грозным (Угрюмов)","a":"Grigory Ugryumov","lic":"Public domain"},
-{"s":"history","sn":"История","f":"Batu_Khan_on_the_Throne_by_Rashid_al-Din_(cropped).jpg","l":"Бату-хан на троне (Рашид ад-Дин)","a":"Rashid al-Din Hamadani","lic":"Public domain"},
-{"s":"history","sn":"История","f":"Джанибек_хан_1375.png","l":"Джанибек-хан (1375)","a":"Не указан на странице файла","lic":"Public domain"},
-{"s":"history","sn":"История","f":"Golden_Horde_in_the_Catalan_Atlas_(1375).jpg","l":"Золотая Орда в Каталонском атласе","a":"Cresques Abraham","lic":"Public domain"},
-{"s":"architecture","sn":"Архитектура","f":"Стены_и_башни_Казань_8.jpg","l":"Стены и башни Казанского кремля","a":"Ulaisaeva","lic":"CC BY-SA 4.0"},
-{"s":"architecture","sn":"Архитектура","f":"Kazan_Kremlin_(2020-12-10)_09.jpg","l":"Казанский кремль (2020)","a":"Vyacheslav Kirillin","lic":"CC BY-SA 4.0"},
-{"s":"architecture","sn":"Архитектура","f":"Kazan_Kremlin_-_panoramio_(6).jpg","l":"Казанский кремль, панорама","a":"Айрат Хайруллин","lic":"CC BY 3.0"},
-{"s":"architecture","sn":"Архитектура","f":"Kazan_University_main_building_(2021-03-05)_05.jpg","l":"Главный корпус КГУ","a":"Engelberthumperdink","lic":"CC BY-SA 4.0"},
-{"s":"architecture","sn":"Архитектура","f":"Kazan_Ensemble_of_Kazan_University_2024-07-14_1619.jpg","l":"Ансамбль Казанского университета","a":"Mike1979 Russia","lic":"CC BY-SA 3.0"},
-{"s":"religion","sn":"Религия","f":"Marjani_Mosque_interior_(2024-04-01)_09.jpg","l":"Интерьер мечети Марджани","a":"Vyacheslav Kirillin","lic":"CC BY-SA 4.0"},
-{"s":"religion","sn":"Религия","f":"Mirgaziyan_Mosque_interior_(2023-06-13)_21.jpg","l":"Интерьер мечети Миргазиян","a":"Vyacheslav Kirillin","lic":"CC BY-SA 4.0"},
-{"s":"religion","sn":"Религия","f":"Казанский_собор_Kazan_Cathedral_(44122650).jpeg","l":"Казанский собор (собор Божией Матери)","a":"Alexey Elfimov","lic":"CC BY-SA 3.0"},
-{"s":"religion","sn":"Религия","f":"Church_of_Image_of_Edessa,_Kazan_(2025-07-15)_04.jpg","l":"Церковь Одигитрии в Казани","a":"Михаил Фролов","lic":"CC BY 4.0"},
-{"s":"religion","sn":"Религия","f":"Night_Kazan_Theatre_(186403567).jpeg","l":"Ночной Казанский театр","a":"Лечение наркомании","lic":"CC0"},
-{"s":"festivals","sn":"Праздники","f":"Игра_на_Сабантуе.jpg","l":"Игра на Сабантуе","a":"Игорь Улитин","lic":"CC BY-SA 4.0"},
-{"s":"festivals","sn":"Праздники","f":"Group_in_Tatar_national_costumes_at_Sabantuy,_Pavlodar.jpg","l":"Группа в татарских национальных костюмах на Сабантуе","a":"Graphique38","lic":"CC BY 4.0"},
-{"s":"festivals","sn":"Праздники","f":"Woman_performing_Shashu_ritual_at_Sabantuy,_Pavlodar.jpg","l":"Обряд «Шашу» на Сабантуе","a":"Graphique38","lic":"CC BY 4.0"},
-{"s":"festivals","sn":"Праздники","f":"Масленичные_блины.jpg","l":"Масленичные блины","a":"Anastasiya Lvova","lic":"CC BY-SA 4.0"},
-{"s":"festivals","sn":"Праздники","f":"Блины_на_масленицу_01.jpg","l":"Блины на Масленицу","a":"Екатерина Борисова","lic":"CC BY-SA 4.0"},
-{"s":"cuisine","sn":"Кухня","f":"Ochpochmak_(2024-04-22).jpg","l":"Очпочмак","a":"Vyacheslav Kirillin","lic":"CC BY-SA 4.0"},
-{"s":"cuisine","sn":"Кухня","f":"Chak-chak_(2024-04-22).jpg","l":"Чак-чак","a":"Vyacheslav Kirillin","lic":"CC BY-SA 4.0"},
-{"s":"cuisine","sn":"Кухня","f":"It_baleshe_(2024-04-22)_01.jpg","l":"Ит бэлеш (1)","a":"Vyacheslav Kirillin","lic":"CC BY-SA 4.0"},
-{"s":"cuisine","sn":"Кухня","f":"Gobadiya_(2024-04-22).jpg","l":"Губадия","a":"Vyacheslav Kirillin","lic":"CC BY-SA 4.0"},
-{"s":"cuisine","sn":"Кухня","f":"Echpochmak_cafe_Moscow.jpg","l":"Эчпочмак (кофейня)","a":"Alexander V. Solomin","lic":"CC BY-SA 4.0"},
-{"s":"cuisine","sn":"Кухня","f":"Kazan_kabartmasy_(2024-04-22).jpg","l":"Казанский калмык","a":"Vyacheslav Kirillin","lic":"CC BY-SA 4.0"},
-{"s":"crafts","sn":"Промыслы","f":"Kalpak_(Kırgız).jpg","l":"Калфак (тюркский головной убор)","a":"Basak","lic":"CC BY-SA 4.0"},
-{"s":"crafts","sn":"Промыслы","f":"Head_dresses_of_the_Republic_of_Tatarstan.jpg","l":"Головные уборы Республики Татарстан","a":"Stamp issuing authority - MARKA Publishing & Trading Centre. Printer - Association GOZNAK of the Ministry of Finance of","lic":"Public domain"},
-{"s":"crafts","sn":"Промыслы","f":"Орнамент_Муаззам_Урду.jpg","l":"Орнамент Муаззам Урду","a":"фото Qypchak","lic":"CC BY-SA 3.0"},
-{"s":"crafts","sn":"Промыслы","f":"Tatarstan_artel_ceramics_(2023-11-15)_01.jpg","l":"Керамика артели «Татарстан»","a":"Vyacheslav Kirillin","lic":"CC BY-SA 4.0"},
-{"s":"history","sn":"История","f":"Bulgarian_ulus_-_ru.svg","l":"Карта Волжского Булгарского улуса","a":"Общественное достояние (карта в Викискладе)","lic":"Public domain"}
+{"s": "index", "sn": "Главная", "src": "img/kremlin_day.jpg", "alt": "Казанский кремль днём: белокаменные стены, башни и купола за рекой", "l": "Казанский кремль с набережной.", "a": "", "lic": "", "own": true},
+{"s": "index", "sn": "Главная", "src": "img/spasskaya_tower.jpg", "alt": "Спасская башня Казанского кремля: краснокирпичные стены, арка ворот и зелёный шпиль", "l": "Спасская башня — въезд в кремль.", "a": "", "lic": "", "own": true},
+{"s": "index", "sn": "Главная", "src": "img/kulsharif_day.jpg", "alt": "Мечеть Кул Шариф днём: бирюзовый купол и минареты на фоне голубого неба", "l": "Мечеть Кул Шариф в Казанском кремле.", "a": "", "lic": "", "own": true},
+{"s": "index", "sn": "Главная", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kayyum_Nasiri.jpg?width=1600", "alt": "Портрет учёного-энциклопедиста Каюма Насыри", "l": "Каюм Насыри (портрет)", "a": "Айгөл-Зара", "lic": "CC BY-SA 4.0", "own": false},
+{"s": "index", "sn": "Главная", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tuqay_portrait.jpg?width=1600", "alt": "Портрет поэта Габдуллы Тукая", "l": "Портрет Габдуллы Тукая", "a": "Не указан на странице файла", "lic": "Public domain", "own": false},
+{"s": "index", "sn": "Главная", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Musa_Dzhalil%2C_1930s.jpg?width=1600", "alt": "Портрет поэта Мусы Джалиля, 1930-е годы", "l": "Муса Джалиль, 1930-е", "a": "Не указан на странице файла", "lic": "Public domain", "own": false},
+{"s": "index", "sn": "Главная", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kayum_Nasyri_celestial_globe_%282021-05-11%29_01.jpg?width=1600", "alt": "Небесный глобус Каюма Насыри — старинный прибор для определения широты", "l": "Небесный глобус Каюма Насыри (1)", "a": "Vyacheslav Kirillin", "lic": "CC BY-SA 4.0", "own": false},
+{"s": "index", "sn": "Главная", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kayum_Nasyri_celestial_globe_%282021-05-11%29_02.jpg?width=1600", "alt": "Небесный глобус Каюма Насыри, второй ракурс", "l": "Небесный глобус Каюма Насыри (2)", "a": "Vyacheslav Kirillin", "lic": "CC BY-SA 4.0", "own": false},
+{"s": "history", "sn": "История", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Capture_of_Kazan%2C_Ivan_the_Terrible_%28Grigoriy_Ugryumov%29.jpg?width=1600", "alt": "Взятие Казани Иваном Грозным: картина из собрания Государственного исторического музея", "l": "Взятие Казани Иваном Грозным (Угрюмов)", "a": "Grigory Ugryumov", "lic": "Public domain", "own": false},
+{"s": "history", "sn": "История", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Batu_Khan_on_the_Throne_by_Rashid_al-Din_%28cropped%29.jpg?width=1600", "alt": "Бату-хан на троне: миниатюра из «Джирдад-и ат-тарих» Рашид ад-Дина, XIII–XIV века", "l": "Бату-хан на троне (Рашид ад-Дин)", "a": "Rashid al-Din Hamadani", "lic": "Public domain", "own": false},
+{"s": "history", "sn": "История", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bulgarian_ulus_-_ru.svg?width=1600", "alt": "Карта Волжского Булгарского улуса: расселение булгар в Поволжье", "l": "Карта Волжского Булгарского улуса", "a": "Общественное достояние (карта в Викискладе)", "lic": "Public domain", "own": false},
+{"s": "history", "sn": "История", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%94%D0%B6%D0%B0%D0%BD%D0%B8%D0%B1%D0%B5%D0%BA_%D1%85%D0%B0%D0%BD_1375.png?width=1600", "alt": "Портрет хана Джанибека, 1375 год", "l": "Джанибек-хан (1375)", "a": "Не указан на странице файла", "lic": "Public domain", "own": false},
+{"s": "history", "sn": "История", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Golden_Horde_in_the_Catalan_Atlas_%281375%29.jpg?width=1600", "alt": "Золотая Орда на карте из Каталонского аттаса, 1375 год", "l": "Золотая Орда в Каталонском атласе", "a": "Cresques Abraham", "lic": "Public domain", "own": false},
+{"s": "history", "sn": "История", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kayum_Nasyri_celestial_globe_%282021-05-11%29_01.jpg?width=1600", "alt": "Небесный глобус Каюма Насыри — прибор для определения широты по высоте полярной звезды", "l": "Небесный глобус Каюма Насыри (1)", "a": "Vyacheslav Kirillin", "lic": "CC BY-SA 4.0", "own": false},
+{"s": "architecture", "sn": "Архитектура", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kazan_Kremlin_%282020-12-10%29_09.jpg?width=1600", "alt": "Казанский кремль зимой: снежный склон, крепостная стена и башни", "l": "Казанский кремль (2020)", "a": "Vyacheslav Kirillin", "lic": "CC BY-SA 4.0", "own": false},
+{"s": "architecture", "sn": "Архитектура", "src": "img/kulsharif_evening.jpg", "alt": "Казанский кремль вечером: подсвеченные башни, мечеть Кул Шариф и мосты через Волгу", "l": "Казанский кремль вечером.", "a": "", "lic": "", "own": true},
+{"s": "architecture", "sn": "Архитектура", "src": "img/spasskaya_tower.jpg", "alt": "Спасская башня: краснокирпичные стены, арка ворот, зелёный шпиль и полумесяц", "l": "Спасская башня — главные ворота кремля.", "a": "", "lic": "", "own": true},
+{"s": "architecture", "sn": "Архитектура", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kazan_Ensemble_of_Kazan_University_2024-07-14_1619.jpg?width=1600", "alt": "Ансамбль зданий Казанского университета: главный корпус и окружающие корпуса", "l": "Ансамбль Казанского университета", "a": "Mike1979 Russia", "lic": "CC BY-SA 3.0", "own": false},
+{"s": "architecture", "sn": "Архитектура", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kazan_University_main_building_%282021-03-05%29_05.jpg?width=1600", "alt": "Главный корпус Казанского федерального университета — белокаменный корпус в стиле русского ампира", "l": "Главный корпус КГУ", "a": "Engelberthumperdink", "lic": "CC BY-SA 4.0", "own": false},
+{"s": "religion", "sn": "Религия", "src": "img/kulsharif_evening.jpg", "alt": "Казанский кремль вечером: подсвеченная мечеть Кул Шариф и башни", "l": "Казанский кремль вечером.", "a": "", "lic": "", "own": true},
+{"s": "religion", "sn": "Религия", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mirgaziyan_Mosque_interior_%282023-06-13%29_21.jpg?width=1600", "alt": "Интерьер мечети Миргазиян: светлые стены, деревянные элементы и подсветка", "l": "Интерьер мечети Миргазиян", "a": "Vyacheslav Kirillin", "lic": "CC BY-SA 4.0", "own": false},
+{"s": "religion", "sn": "Религия", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Church_of_Image_of_Edessa%2C_Kazan_%282025-07-15%29_04.jpg?width=1600", "alt": "Церковь Одигитрии в Казани: православный храм с колокольней", "l": "Церковь Одигитрии в Казани", "a": "Михаил Фролов", "lic": "CC BY 4.0", "own": false},
+{"s": "religion", "sn": "Религия", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_Kazan_Cathedral_%2844122650%29.jpeg?width=1600", "alt": "Казанский собор Божией Матери — православный храм, где хранится Казанская икона", "l": "Казанский собор (собор Божией Матери)", "a": "Alexey Elfimov", "lic": "CC BY-SA 3.0", "own": false},
+{"s": "festivals", "sn": "Праздники", "src": "img/sabantuy_games.jpg", "alt": "Соревнования на Сабантуе: участники на поле, зрители и башни Кремля на заднем плане", "l": "Соревнования на Сабантуе.", "a": "", "lic": "", "own": true},
+{"s": "festivals", "sn": "Праздники", "src": "img/sabantuy_dance.jpg", "alt": "Три участника Сабантуя в татарских национальных костюмах под праздничными воротами", "l": "Участники в татарских национальных костюмах.", "a": "", "lic": "", "own": true},
+{"s": "festivals", "sn": "Праздники", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Woman_performing_Shashu_ritual_at_Sabantuy%2C_Pavlodar.jpg?width=1600", "alt": "Обряд «Шашу» на Сабантуе: участница в национальном костюме с ленточными крыльями", "l": "Обряд «Шашу» на Сабантуе", "a": "Graphique38", "lic": "CC BY 4.0", "own": false},
+{"s": "festivals", "sn": "Праздники", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9C%D0%B0%D1%81%D0%BB%D0%B5%D0%BD%D0%B8%D1%87%D0%BD%D1%8B%D0%B5_%D0%B1%D0%BB%D0%B8%D0%BD%D1%8B.jpg?width=1600", "alt": "Масленичные блины: стопка блинов с зеленью и сметаной", "l": "Масленичные блины", "a": "Anastasiya Lvova", "lic": "CC BY-SA 4.0", "own": false},
+{"s": "festivals", "sn": "Праздники", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%91%D0%BB%D0%B8%D0%BD%D1%8B_%D0%BD%D0%B0_%D0%BC%D0%B0%D1%81%D0%BB%D0%B5%D0%BD%D0%B8%D1%86%D1%83_01.jpg?width=1600", "alt": "Блины на Масленицу: праздничная подача на столе", "l": "Блины на Масленицу", "a": "Екатерина Борисова", "lic": "CC BY-SA 4.0", "own": false},
+{"s": "festivals", "sn": "Праздники", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%98%D0%B3%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A1%D0%B0%D0%B1%D0%B0%D0%BD%D1%82%D1%83%D0%B5.jpg?width=1600", "alt": "Игра на Сабантуе: праздничная культура и народные развлечения", "l": "Игра на Сабантуе", "a": "Игорь Улитин", "lic": "CC BY-SA 4.0", "own": false},
+{"s": "cuisine", "sn": "Кухня", "src": "img/echpochmak.jpg", "alt": "Эчпочмак с раскрытым тестом: мясная начинка с картофелем и луком", "l": "Эчпочмак: мясо, картофель и лук под тестом.", "a": "", "lic": "", "own": true},
+{"s": "cuisine", "sn": "Кухня", "src": "img/ochpochmak.jpg", "alt": "Очпочмак: треугольные пироги на белом блюде", "l": "Очпочмак.", "a": "", "lic": "", "own": true},
+{"s": "cuisine", "sn": "Кухня", "src": "img/chak_chak.jpg", "alt": "Чак-чак: золотистая горка кусочков теста в сиропе на белом блюде", "l": "Чак-чак.", "a": "", "lic": "", "own": true},
+{"s": "cuisine", "sn": "Кухня", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/It_baleshe_%282024-04-22%29_01.jpg?width=1600", "alt": "Ит бэлеш: треугольный пирог с мясом, луком и картофелем", "l": "Ит бэлеш (1)", "a": "Vyacheslav Kirillin", "lic": "CC BY-SA 4.0", "own": false},
+{"s": "cuisine", "sn": "Кухня", "src": "img/gubadiya.jpg", "alt": "Губадия: круглый пирог в разрезе слоями, рядом чай и сухофрукты", "l": "Губадия в разрезе.", "a": "", "lic": "", "own": true},
+{"s": "cuisine", "sn": "Кухня", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kazan_kabartmasy_%282024-04-22%29.jpg?width=1600", "alt": "Казанский калмык: чай с молоком и топлёным маслом в татарской посуде", "l": "Казанский калмык", "a": "Vyacheslav Kirillin", "lic": "CC BY-SA 4.0", "own": false},
+{"s": "crafts", "sn": "Промыслы", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9E%D1%80%D0%BD%D0%B0%D0%BC%D0%B5%D0%BD%D1%82_%D0%9C%D1%83%D0%B0%D0%B7%D0%B7%D0%B0%D0%BC_%D0%A3%D1%80%D0%B4%D1%83.jpg?width=1600", "alt": "Орнамент Муаззам Урду: растительно-геометрический узор золотого шитья", "l": "Орнамент Муаззам Урду. Иллюстрация", "a": "фото Qypchak", "lic": "CC BY-SA 3.0", "own": false},
+{"s": "crafts", "sn": "Промыслы", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kalpak_%28K%C4%B1rg%C4%B1z%29.jpg?width=1600", "alt": "Калфак — тюркский головной убор с вышитым верхом", "l": "Калфак (тюркский головной убор)", "a": "Basak", "lic": "CC BY-SA 4.0", "own": false},
+{"s": "crafts", "sn": "Промыслы", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Head_dresses_of_the_Republic_of_Tatarstan.jpg?width=1600", "alt": "Головные уборы Республики Татарстан: музейная коллекция калфаков и других головных уборов", "l": "Головные уборы Республики Татарстан", "a": "Stamp issuing authority - MARKA Publishing &amp; Trading Centre. Printer - Association GOZNAK of the Ministry of Finance of", "lic": "Public domain", "own": false},
+{"s": "crafts", "sn": "Промыслы", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tatarstan_artel_ceramics_%282023-11-15%29_01.jpg?width=1600", "alt": "Керамика артели «Татарстан»: декоративная посуда с татарским орнаментом", "l": "Керамика артели «Татарстан»", "a": "Vyacheslav Kirillin", "lic": "CC BY-SA 4.0", "own": false}
 ];
 var g=document.getElementById("gal");
 GAL.forEach(function(it){
   var fig=document.createElement("figure");fig.className="card gal-item";fig.setAttribute("data-sec",it.s);
   var im=document.createElement("img");im.loading="lazy";im.decoding="async";
-  im.src="https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(it.f)+"?width=1600";
-  im.alt=it.l+" — раздел «"+it.sn+"», Казань";
+  im.src=it.src;im.alt=it.alt;
   var cap=document.createElement("div");cap.className="cap";
   var h=document.createElement("h4");h.textContent=it.l;cap.appendChild(h);
   var p=document.createElement("p");p.className="small";
-  p.textContent="Автор: "+it.a+" · Лицензия: "+it.lic+" · ";
-  var a=document.createElement("a");a.href="https://commons.wikimedia.org/wiki/File:"+encodeURI(it.f);a.target="_blank";a.rel="noopener noreferrer";a.textContent="Wikimedia Commons";
-  p.appendChild(a);cap.appendChild(p);fig.appendChild(im);fig.appendChild(cap);g.appendChild(fig);
+  if(it.own){p.textContent="Фото: Карим Харасов";}
+  else{p.textContent="Автор: "+it.a+" · Лицензия: "+it.lic+" · Wikimedia Commons";}
+  cap.appendChild(p);
+  fig.appendChild(im);fig.appendChild(cap);g.appendChild(fig);
 });
 </script>
-  <p class="small" style="padding:30px 0 60px">Общее число фотографий на сайте: 36. Под каждой — автор, лицензия и прямая ссылка на страницу файла в Wikimedia Commons.</p>
+  <p class="small" style="padding:30px 0 60px">Фотографий в галерее: 39. Часть снимков сделана для этого проекта, часть — из Викисклада.</p>
 </div>
 
 </main>
@@ -87,10 +90,10 @@ GAL.forEach(function(it){
   <div class="wrap footgrid">
     <div>
       <p><strong style="color:#EDE7DC">Казань · культура</strong><br>Учебный проект: культура и история Казани.<br>© 2026 Карим Харасов</p>
-      <p class="small">Изображения — Wikimedia Commons; авторство и лицензия указаны в подписях к фотографиям.</p>
+      <p class="small">Фотографии сделаны для этого проекта; часть изображений — Wikimedia Commons, лицензии указаны в подписях.</p>
     </div>
     <div><p class="kicker">Разделы</p><p style="line-height:2"><a href="index.html">Главная</a><a href="history.html">История</a><a href="architecture.html">Архитектура</a><a href="religion.html">Религия</a><a href="festivals.html">Праздники</a><a href="cuisine.html">Кухня</a><a href="crafts.html">Промыслы</a><a href="gallery.html">Галерея</a></p></div>
-    <div><p class="kicker">Связь</p><p class="small">Иллюстрации: Wikimedia Commons (см. подписи).<br>Шрифты: Playfair Display, Inter.</p></div>
+    <div><p class="kicker">Связь</p><p class="small">Иллюстрации: собственные съёмки и Wikimedia Commons (см. подписи).<br>Шрифты: Playfair Display, Inter.</p></div>
   </div>
 </footer>
 <script src="main.js" defer></script>
